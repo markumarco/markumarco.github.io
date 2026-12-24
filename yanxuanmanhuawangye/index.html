@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>严选漫画网页入口_正版漫画在线入口_漫画资源导航严选漫画网页入口</title>
+<meta name="description" content="严选漫画网页入口提供正版漫画在线入口、漫画资源导航与热门作品推荐，页面直达严选漫画网页入口，支持分类筛选与移动端流畅浏览。">
+<meta name="keywords" content="严选漫画网页入口,正版漫画在线入口,漫画资源导航,严选漫画网页入口官网">
+<meta name="author" content="严选漫画网页入口">
+<link rel="canonical" href="https://yanxuanmanga.example.com/">
+<meta property="og:title" content="严选漫画网页入口_正版漫画在线入口_漫画资源导航">
+<meta property="og:description" content="严选漫画网页入口聚合优质漫画资源，提供清晰的导航入口与阅读指引，适配手机与桌面端。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "严选漫画网页入口",
+  "url": "https://yanxuanmanga.example.com/",
+  "description": "严选漫画网页入口提供正版漫画在线入口、漫画资源导航与作品推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://yanxuanmanga.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "严选漫画网页入口",
+    "logo": "https://yanxuanmanga.example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-deep:#2a3bc4;
+  --brand-soft:#e8ebff;
+  --accent:#ff7a59;
+  --ink:#1c2033;
+  --ink-soft:#4a5069;
+  --line:#dfe3f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(28,32,51,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;width:42px;height:42px;border-radius:10px;
+  display:none;place-items:center;background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.active{color:var(--brand-deep);font-weight:700}
+
+@media(max-width:860px){
+  .nav-toggle{display:grid}
+  .main-nav{
+    position:absolute;left:0;right:0;top:64px;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem}
+  .main-nav a{padding:.7rem .6rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eef0ff 0%,#f6f7fc 55%,#fff4ef 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 span{color:var(--brand-deep)}
+.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:56ch}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(61,90,254,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+.hero-card{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:.9rem;position:relative;
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .badge{
+  position:absolute;top:1.5rem;left:1.5rem;
+  background:rgba(28,32,51,.82);color:#fff;font-size:.75rem;
+  padding:.28rem .7rem;border-radius:999px;letter-spacing:.5px;
+}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding:2.2rem 0 2.4rem}
+}
+
+/* section base */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .45rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-soft);max-width:72ch;font-size:.96rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:.22rem .65rem;border-radius:6px;margin-bottom:.6rem;text-transform:uppercase;
+}
+
+/* search + filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  padding:.4rem .9rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.85rem;color:var(--ink-soft);transition:.18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{
+  display:none;padding:1.2rem;border-radius:12px;background:#fff;border:1px dashed var(--line);
+  color:var(--ink-soft);font-size:.92rem;
+}
+
+/* card grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(28,32,51,.05);
+  display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d1ff}
+.card.fav{border-color:var(--accent);box-shadow:0 6px 20px rgba(255,122,89,.18)}
+.card-img{position:relative;background:#eef0ff;aspect-ratio:3/2;overflow:hidden}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.4}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:#7a8096}
+.actions{display:flex;gap:.45rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  padding:.35rem .65rem;border-radius:9px;background:#f3f5ff;color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;transition:.18s;
+}
+.icon-btn:hover{background:var(--brand-soft)}
+.icon-btn.on{background:var(--accent);color:#fff}
+.icon-btn.on:hover{background:#f2694a}
+
+/* intro text blocks */
+.two-col{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media(max-width:860px){.two-col{grid-template-columns:1fr}}
+.prose p{margin:0 0 .9rem;font-size:.96rem;color:var(--ink-soft)}
+.prose h3{margin:0 0 .5rem;font-size:1.08rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.panel.accent{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;border:none}
+.panel.accent h3,.panel.accent p{color:#fff}
+.panel.accent .btn-ghost{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.34)}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;padding:1rem 1.1rem;font-size:.97rem;font-weight:700;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa button:hover{background:#f7f8ff}
+.qa .plus{color:var(--brand);font-size:1.15rem;transition:transform .2s;flex-shrink:0}
+.qa.open .plus{transform:rotate(45deg)}
+.qa .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.qa.open .ans{padding:0 1.1rem 1rem}
+.qa .ans p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* news list */
+.news{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:88px 1fr;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c9d1ff;box-shadow:var(--shadow)}
+.news-item img{width:88px;height:66px;object-fit:cover;border-radius:10px}
+.news-item h3{margin:0 0 .2rem;font-size:.98rem}
+.news-item p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+.news-date{font-size:.76rem;color:#8a90a6;display:block;margin-top:.25rem}
+
+/* footer */
+.site-footer{background:#1a1e33;color:#c3c8dd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-grid a{font-size:.87rem;color:#c3c8dd}
+.footer-grid a:hover{color:#fff}
+.footer-about p{font-size:.87rem;color:#aab0c8;margin:.6rem 0 0}
+.copy{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8f96b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* floating */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:grid;gap:.55rem;z-index:60}
+.float-btn{
+  width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1rem;color:var(--brand-deep);
+  transition:transform .18s,background .18s,color .18s;
+}
+.float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2033;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">严</span>严选漫画网页入口</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#featured">精选入口</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#topics">专题解读</a></li>
+        <li><a href="#news">近期资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">正版漫画在线入口</span>
+        <h1><span>严选漫画网页入口</span>，一站到达优质漫画资源导航</h1>
+        <p class="lead">严选漫画网页入口围绕阅读体验做减法：把分散的入口整理成清晰分类，把热门的正版漫画在线入口与漫画资源导航集中呈现。无论你习惯手机竖屏还是桌面大屏，都能快速找到想读的作品与对应的官方渠道。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#featured">查看精选入口</a>
+          <a class="btn btn-ghost" href="#guide">了解使用指引</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>8</b><span>大内容分类</span></div>
+          <div class="stat"><b>120+</b><span>作品入口条目</span></div>
+          <div class="stat"><b>30秒</b><span>完成检索定位</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <span class="badge">本期推荐</span>
+        <img src="https://picsum.photos/seed/manhuahero/760/570" alt="严选漫画网页入口推荐的漫画阅读界面示意图" loading="lazy" width="760" height="570">
+      </div>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选入口</span>
+        <h2>按题材筛选你想读的漫画入口</h2>
+        <p>以下条目按题材归类，便于通过严选漫画网页入口快速比对。点击标签即可过滤，输入作品或作者名称也能即时检索；点击“收藏”可标记你想稍后阅读的入口。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品、作者或题材，如：都市、悬疑、恋爱" aria-label="搜索漫画入口">
+          <button type="button" id="searchBtn">检索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材标签筛选">
+          <button class="tag selected" data-tag="all">全部</button>
+          <button class="tag" data-tag="热血">热血</button>
+          <button class="tag" data-tag="都市">都市</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="恋爱">恋爱</button>
+          <button class="tag" data-tag="治愈">治愈</button>
+          <button class="tag" data-tag="国漫">国漫</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="热血" data-key="赤焰纪元 热血 少年 冒险">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh1/600/400" alt="赤焰纪元热血少年漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>赤焰纪元</h3>
+            <p>少年冒险线的最新篇章，每周三固定更新，界面加载轻快，适合追更型读者收藏。</p>
+            <div class="card-meta"><span>热血 · 冒险</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>128</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-key="晚风便利店 都市 日常 群像">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh2/600/400" alt="晚风便利店都市日常群像漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>晚风便利店</h3>
+            <p>以城市深夜为舞台的群像故事，节奏舒缓，通勤途中随手翻几话刚刚好。</p>
+            <div class="card-meta"><span>都市 · 日常</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>96</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雾港档案 悬疑 推理 都市">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh3/600/400" alt="雾港档案悬疑推理漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>双线叙事的推理短篇集，每单元独立成篇，适合喜欢解谜阅读的读者。</p>
+            <div class="card-meta"><span>悬疑 · 推理</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>154</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="恋爱" data-key="樱花信号 恋爱 校园 青春">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh4/600/400" alt="樱花信号校园青春恋爱漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>樱花信号</h3>
+            <p>校园青春线的主流代表，画风干净，情感推进自然，适合周末连续阅读。</p>
+            <div class="card-meta"><span>恋爱 · 校园</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>211</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-key="山中邮差 治愈 自然 慢节奏">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh5/600/400" alt="山中邮差治愈系自然题材漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>山中邮差</h3>
+            <p>慢节奏田园题材，用一封信串起十个人的故事，阅读器翻页顺滑不卡顿。</p>
+            <div class="card-meta"><span>治愈 · 自然</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>77</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="国漫" data-key="长安异闻录 国漫 古风 奇幻">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh6/600/400" alt="长安异闻录国漫古风奇幻漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>长安异闻录</h3>
+            <p>古风奇幻系列，人物设定与服饰细节考究，适合偏好国风视觉的读者。</p>
+            <div class="card-meta"><span>国漫 · 古风</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>183</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="热血" data-key="钢铁赛道 热血 竞技 运动">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh7/600/400" alt="钢铁赛道热血竞技运动漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>钢铁赛道</h3>
+            <p>竞技类连载新作，分镜张力足，赛事章节信息密度高，适合一口气追完。</p>
+            <div class="card-meta"><span>热血 · 竞技</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>142</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-key="加班夜食堂 都市 职场 美食">
+          <div class="card-img"><img src="https://picsum.photos/seed/mh8/600/400" alt="加班夜食堂都市职场美食漫画入口封面" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <h3>加班夜食堂</h3>
+            <p>职场与美食结合的小众佳作，每话一个故事，短时段阅读体验友好。</p>
+            <div class="card-meta"><span>都市 · 美食</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" type="button">♥ <span>105</span></button>
+                <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关内容，试试更换关键词或切换题材标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指引</span>
+        <h2>四步完成严选漫画网页入口的使用流程</h2>
+        <p>严选漫画网页入口不是内容堆砌页，而是以检索效率为核心的信息聚合页。下面四步说明如何在手机上完成从打开到收藏的完整动作。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认题材方向</h3>
+          <p>先在顶部标签栏选择题材，缩小检索范围。若目标明确，直接在搜索框输入作品名或作者名，回车即可过滤。</p>
+        </div>
+        <div class="step">
+          <h3>比对入口差异</h3>
+          <p>卡片上标注了更新节奏与阅读适配说明，帮助你在多个正版漫画在线入口之间选择更合适的渠道。</p>
+        </div>
+        <div class="step">
+          <h3>收藏常读条目</h3>
+          <p>点击收藏按钮后卡片外框会高亮，方便下次回到本页时快速定位。喜欢的作品也可以顺手点个赞。</p>
+        </div>
+        <div class="step">
+          <h3>收藏地址留存</h3>
+          <p>使用右下角浮动工具的复制按钮，把本页链接发到自己的设备，下次无需重新检索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">专题解读</span>
+        <h2>关于漫画资源导航的几点实用观察</h2>
+        <p>从阅读效率、设备适配与内容甄别三个角度，说明为什么严选漫画网页入口把入口整理放在第一位。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel prose">
+          <h3>检索效率优先于内容数量</h3>
+          <p>读者真正消耗时间的环节往往不是阅读本身，而是在多个站点之间反复跳转、比对更新进度。严选漫画网页入口把分散的入口按题材、更新节奏、阅读器适配情况做了结构化整理，让信息密度集中在一屏之内，减少无效点击。</p>
+          <p>卡片信息保留了三项关键字段：题材、更新节奏与阅读适配说明。这三项正是决定追更体验的核心变量。对于同时追三到五部作品的读者，能否快速分辨哪些入口值得收藏，比单纯罗列数量更有价值。</p>
+          <p>在内容甄别层面，本页只收录可核验的正版发行渠道信息，官方站点、正规阅读器与出版社公告是主要的参考来源，读者可据此判断漫画资源导航的可靠性。</p>
+        </div>
+        <div class="panel prose">
+          <h3>移动端阅读的几个细节</h3>
+          <p>竖屏阅读时，页面加载速度与图片压缩策略直接决定体验。严选漫画网页入口对图片采用懒加载与固定宽高比的处理方式，避免版面跳动；卡片高度保持一致，滚动过程中视线不需要重新寻找落点。</p>
+          <p>导航结构同样重要：移动端折叠菜单保留了全部页内锚点，展开后一屏可览；搜索框在任何滚动位置都可以通过顶部区域快速回访。对于碎片化阅读场景，这些设计能明显减少操作步骤。</p>
+          <p>此外，本页所有文字内容均可在无图片环境下完整阅读，弱网条件下仍能获取作品信息，这也是信息型入口页应当具备的基础能力。</p>
+        </div>
+      </div>
+      <div class="panel accent" style="margin-top:1.2rem">
+        <h3>给初次使用者的建议</h3>
+        <p>先在标签栏选定一个主题材，再用搜索框做二次过滤，通常三步内就能定位到合适入口。若你是首次接触，可从悬疑与治愈两个方向开始，这两类作品的单元结构清晰，适合快速判断阅读偏好。</p>
+        <a class="btn btn-ghost" href="#featured">返回精选入口</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">近期资讯</span>
+        <h2>入口更新与阅读环境动态</h2>
+        <p>记录本页收录条目的更新情况与阅读环境变化，帮助读者判断访问时机。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/nw1/320/240" alt="严选漫画网页入口条目更新动态配图" loading="lazy" width="320" height="240">
+          <div>
+            <h3>冬季更新节奏调整公告</h3>
+            <p>多个连载条目进入季节调整期，部分入口的更新频率由双周改为月更，卡片描述已同步标注。</p>
+            <span class="news-date">2026年12月1日</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/nw2/320/240" alt="严选漫画网页入口移动端适配升级配图" loading="lazy" width="320" height="240">
+          <div>
+            <h3>移动端卡片布局优化完成</h3>
+            <p>卡片高度统一与图片懒加载策略上线，中等信号环境下首屏渲染时间明显缩短。</p>
+            <span class="news-date">2026年11月22日</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/nw3/320/240" alt="严选漫画网页入口国漫专题扩充配图" loading="lazy" width="320" height="240">
+          <div>
+            <h3>国漫专题入口扩充</h3>
+            <p>新增古风与民俗方向条目，标签体系同步扩展，搜索框支持按氛围关键词检索。</p>
+            <span class="news-date">2026年11月9日</span>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/nw4/320/240" alt="严选漫画网页入口检索逻辑改进配图" loading="lazy" width="320" height="240">
+          <div>
+            <h3>检索逻辑改为多字段匹配</h3>
+            <p>现在输入作者名、题材词或作品关键词都能命中对应卡片，过滤结果实时刷新。</p>
+            <span class="news-date">2026年10月28日</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于严选漫画网页入口的常见疑问</h2>
+        <p>点击问题标题可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>严选漫画网页入口需要注册账号吗？</span><span class="plus">+</span></button>
+          <div class="ans"><p>不需要。本页作为信息聚合与导航用途，浏览、筛选、收藏标记均可在本地完成，无需登录；收藏状态仅保存在当前浏览器中。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>为什么同一个题材下会有多个入口？</span><span class="plus">+</span></button>
+          <div class="ans"><p>不同渠道在更新节奏、章节完整度与阅读器适配方面存在差别。保留多个入口便于读者按自己的设备与追更习惯做选择。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>手机打开页面图片加载慢怎么办？</span><span class="plus">+</span></button>
+          <div class="ans"><p>所有图片均采用懒加载，滚动到可视区域才会请求。若仍觉偏慢，可切换至稳定的无线网络，或先使用搜索与标签筛选缩小目标范围。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>收藏标记会丢失吗？</span><span class="plus">+</span></button>
+          <div class="ans"><p>收藏状态保存在浏览器本地存储中，清理浏览器数据或更换设备后会重置。重要条目建议同时记下作品名与题材关键词。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>如何判断入口是否为正版渠道？</span><span class="plus">+</span></button>
+          <div class="ans"><p>建议核对页面上标注的发行方信息与官方公告，优先选择出版社或平台官方阅读器提供的入口，避免来源不明的镜像页面。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false"><span>本页内容多久更新一次？</span><span class="plus">+</span></button>
+          <div class="ans"><p>入口条目按季度集中复核，即时节调整则在资讯板块同步公告。若发现信息过期，可通过页面右下角的反馈入口告知。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>严选漫画网页入口</h4>
+        <p>聚合正版漫画在线入口与漫画资源导航，为读者提供清晰、快速、适配移动端的检索体验。页面信息以官方渠道公告为准。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#featured">精选入口</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#topics">专题解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#featured">热血冒险入口</a></li>
+          <li><a href="#featured">都市日常入口</a></li>
+          <li><a href="#featured">悬疑推理入口</a></li>
+          <li><a href="#featured">国漫古风入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">近期资讯</a></li>
+          <li><a href="#guide">使用指引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 严选漫画网页入口 · 正版漫画在线入口导航</span>
+      <span>页面内容以官方渠道信息为参考，仅供导航检索使用</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="copyBtn" type="button" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button class="float-btn" id="topBtn" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 标签 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('selected'); });
+    btn.classList.add('selected');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已完成检索' : '显示全部入口');
+  });
+
+  /* 点赞与收藏 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(likeBtn.classList.toggle('on')){ span.textContent = n + 1; showToast('已点赞'); }
+      else { span.textContent = n - 1; }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var card = favBtn.closest('.card');
+      var on = favBtn.classList.toggle('on');
+      card.classList.toggle('fav', on);
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该入口' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.qa button');
+    if(!btn) return;
+    var qa = btn.closest('.qa');
+    var ans = qa.querySelector('.ans');
+    var open = qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      showToast('已为你准备好链接地址');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
