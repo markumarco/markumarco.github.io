@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小草传媒有限公司_品牌内容营销与短视频制作_杭州影视广告全案服务</title>
+<meta name="description" content="小草传媒有限公司专注品牌内容营销、短视频制作与影视广告全案，提供创意策划、拍摄制作、社媒运营与传播投放一体化服务。">
+<meta name="keywords" content="小草传媒有限公司,品牌内容营销,短视频制作,影视广告,杭州传媒公司">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://www.xiaocao-media.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小草传媒有限公司",
+  "url": "https://www.xiaocao-media.example/",
+  "logo": "https://www.xiaocao-media.example/logo.png",
+  "description": "小草传媒有限公司是一家专注品牌内容营销、短视频制作与影视广告全案的内容型传媒机构。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-571-8800-0000",
+    "contactType": "customer service",
+    "areaServed": "CN"
+  },
+  "sameAs": [
+    "https://weibo.com/xiaocaomedia",
+    "https://www.douyin.com/user/xiaocaomedia"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#1f6f68;
+  --accent:#e0a53c;
+  --ink:#16302f;
+  --muted:#56706e;
+  --bg:#eef4f3;
+  --card:#ffffff;
+  --line:#d6e3e1;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,62,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(238,244,243,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .mark{width:2rem;height:2rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#dcebe9;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(120% 90% at 90% 0%,rgba(224,165,60,.28),transparent 55%),
+    radial-gradient(100% 80% at 0% 100%,rgba(31,111,104,.35),transparent 60%),
+    linear-gradient(160deg,#0f3d3e,#1f6f68 70%,#2c8a80);
+  color:#eefaf8;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  border:1px solid rgba(238,250,248,.45);border-radius:999px;
+  padding:.25rem .8rem;margin-bottom:1rem;color:#f4e2bd;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);font-weight:800;letter-spacing:.01em}
+.hero p{color:#cfe8e4;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(224,165,60,.35)}
+.btn-ghost{background:transparent;color:#eefaf8;border-color:rgba(238,250,248,.55)}
+.btn-ghost:hover{background:rgba(238,250,248,.14);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff}
+.stat span{font-size:.82rem;color:#a9d3cd}
+.hero-card{
+  background:rgba(238,250,248,.1);border:1px solid rgba(238,250,248,.28);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:#bfe2dd;margin-top:.6rem}
+
+/* section */
+.section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:56rem;margin-bottom:1.8rem}
+.section-head .tag{
+  color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,2rem);font-weight:800}
+.section-head p{color:var(--muted)}
+
+/* services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+  position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto -30% -60% auto;width:12rem;height:12rem;
+  background:radial-gradient(circle,rgba(31,111,104,.13),transparent 70%);opacity:0;transition:opacity .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,61,62,.14);border-color:#9fc9c4}
+.card:hover::after{opacity:1}
+.card .ico{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#dcebe9,#c3e2dc);color:var(--brand);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;color:var(--brand)}
+.card p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* cases */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:background .22s,color .22s,border-color .22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.case{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.case:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(15,61,62,.14)}
+.case img{aspect-ratio:16/10;object-fit:cover}
+.case-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.case-body h3{font-size:1.02rem;color:var(--brand);margin:0}
+.case-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.badge{display:inline-block;font-size:.75rem;background:#e5f1ef;color:var(--brand-2);border-radius:6px;padding:.15rem .55rem;align-self:flex-start}
+.case-meta{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--muted);padding-top:.4rem;border-top:1px dashed var(--line)}
+.like-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .22s;font-family:inherit;
+}
+.like-btn:hover{border-color:#d98b8b;color:#c25555}
+.like-btn.liked{background:#fdeaea;border-color:#f0b6b6;color:#c25555;font-weight:600}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.93rem;color:var(--muted);
+}
+.about-list li b{color:var(--brand);flex:none}
+.dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:none}
+
+/* process */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;counter-reset:s}
+.flow-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;
+}
+.flow-item::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:#b8d8d3;display:block;margin-bottom:.4rem;
+}
+.flow-item h3{font-size:1rem;margin-bottom:.3rem}
+.flow-item p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q .sign{color:var(--accent);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--muted);font-size:.93rem}
+.faq-a p{padding:0 1.2rem 1rem;margin:0}
+.faq-item.open .faq-a{max-height:24rem}
+
+/* contact */
+.contact{
+  background:linear-gradient(150deg,#0f3d3e,#1f6f68);color:#eefaf8;
+  border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);margin-bottom:clamp(2rem,5vw,3.5rem);
+}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem)}
+.contact h2{font-size:clamp(1.35rem,3vw,1.9rem);font-weight:800}
+.contact p{color:#c5e4e0;font-size:.95rem}
+.contact dl{margin:1.2rem 0 0;display:grid;gap:.6rem}
+.contact dt{font-size:.8rem;color:#9fcac4}
+.contact dd{margin:0;font-size:1.02rem;font-weight:600}
+.field{display:grid;gap:.4rem;margin-bottom:.9rem}
+.field label{font-size:.85rem;color:#bfe2dd}
+.field input,.field textarea{
+  width:100%;padding:.75rem .9rem;border-radius:10px;border:1px solid rgba(238,250,248,.35);
+  background:rgba(238,250,248,.1);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.field input::placeholder,.field textarea::placeholder{color:#9fcac4}
+.field input:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:2px;background:rgba(238,250,248,.16)}
+
+/* footer */
+.site-footer{background:#0b2b2c;color:#a9c9c6;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;padding-bottom:1.5rem;border-bottom:1px solid rgba(169,201,198,.2)}
+.foot-grid h3{color:#e7f5f3;font-size:.98rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;padding-top:1.1rem;font-size:.82rem;color:#82a6a3}
+.foot-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.mini-btn{
+  background:rgba(169,201,198,.12);border:1px solid rgba(169,201,198,.3);color:#dff1ef;
+  border-radius:999px;padding:.35rem .9rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  transition:background .22s;
+}
+.mini-btn:hover{background:rgba(169,201,198,.26)}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#0f3d3e;color:#eefaf8;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  box-shadow:0 12px 30px rgba(15,61,62,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+  box-shadow:0 10px 24px rgba(15,61,62,.3);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .about-grid img{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:.6rem 4vw 1rem;gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap head-inner">
+    <div class="logo"><span class="mark">草</span>小草传媒有限公司</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#services">业务板块</a>
+      <a href="#cases">精选案例</a>
+      <a href="#about">关于我们</a>
+      <a href="#process">服务流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">内容 · 影像 · 传播</span>
+        <h1 id="heroTitle">小草传媒有限公司，让品牌内容长出真实的影响力</h1>
+        <p>小草传媒有限公司是一家立足杭州、服务全国的内容型传媒机构。我们围绕品牌内容营销、短视频制作与影视广告全案，把策略、创意、拍摄、运营和投放连成一条完整链路，帮助企业在注意力稀缺的时代被看见、被记住、被选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约内容诊断</a>
+          <a class="btn btn-ghost" href="#cases">查看精选案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>9 年</b><span>内容行业深耕</span></div>
+          <div class="stat"><b>620+</b><span>交付视频作品</span></div>
+          <div class="stat"><b>46</b><span>合作品牌客户</span></div>
+          <div class="stat"><b>4.2 亿</b><span>累计自然播放</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="小草传媒有限公司摄制团队在片场使用专业摄影机拍摄品牌广告" loading="eager" width="900" height="675">
+        <figcaption>小草传媒有限公司摄制现场 · 品牌广告拍摄执行</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">BUSINESS</span>
+        <h2 id="servicesTitle">小草传媒有限公司的四条核心业务线</h2>
+        <p>从一次开机到一次增长，我们把内容当作产品来打磨：先想清楚说什么，再决定怎么拍，最后把内容送到对的人面前。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◆</div>
+          <h3>品牌内容策略</h3>
+          <p>梳理品牌资产与人群洞察，建立内容主题矩阵与年度内容日历，用一句话定义品牌表达，让每一条内容都指向同一个心智位置。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>短视频与影视广告制作</h3>
+          <p>覆盖产品片、品牌片、TVC、纪实短片与信息流素材，自有导演、摄影、剪辑与调色团队，从脚本分镜到成片交付全流程可控。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>社媒账号运营</h3>
+          <p>提供账号定位、选题生产、直播脚本与数据复盘，帮助品牌在抖音、视频号、小红书搭建可持续输出的内容阵地，把流量沉淀为资产。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▲</div>
+          <h3>内容投放与效果复盘</h3>
+          <p>基于内容标签做达人匹配与投放组合，建立可量化的复盘看板，让每一次内容投入都能回答“带来了什么”这一问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PORTFOLIO</span>
+        <h2 id="casesTitle">精选案例：不同行业的内容解法</h2>
+        <p>点击标签筛选你关心的行业方向，看看小草传媒有限公司如何为不同阶段的企业定制内容方案。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例类型筛选">
+        <button class="chip active" data-filter="all">全部案例</button>
+        <button class="chip" data-filter="brand">品牌广告片</button>
+        <button class="chip" data-filter="short">短视频运营</button>
+        <button class="chip" data-filter="doc">纪实与访谈</button>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80" alt="小草传媒有限公司为制造业客户拍摄的工厂品牌形象广告片画面" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">品牌广告片</span>
+            <h3>精密制造企业品牌升级片</h3>
+            <p>以“毫米之间的坚持”为主题，用微观镜头语言讲述生产线的技术积累，上线后企业官网咨询量提升明显。</p>
+            <div class="case-meta">
+              <span>杭州 · 2025</span>
+              <button class="like-btn" type="button" data-likes="128" aria-label="点赞该案例"><span aria-hidden="true">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="小草传媒有限公司拍摄团队为茶饮品牌制作短视频素材的桌面拍摄场景" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">短视频运营</span>
+            <h3>新式茶饮区域账号冷启动</h3>
+            <p>三个月内产出 96 条短视频，围绕门店日常与新品测评建立内容节奏，账号从零粉丝增长至 12 万本地关注。</p>
+            <div class="case-meta">
+              <span>杭州 · 2025</span>
+              <button class="like-btn" type="button" data-likes="96" aria-label="点赞该案例"><span aria-hidden="true">♡</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=80" alt="小草传媒有限公司纪录片项目受访者在采访场景中讲述创业经历" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">纪实与访谈</span>
+            <h3>二十年老手艺人访谈纪录</h3>
+            <p>以第三人称视角记录匠人日常工作，用克制的镜头与真实对话完成品牌人文表达，成为客户年度传播主片。</p>
+            <div class="case-meta">
+              <span>浙江 · 2024</span>
+              <button class="like-btn" type="button" data-likes="154" aria-label="点赞该案例"><span aria-hidden="true">♡</span><span class="num">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80" alt="小草传媒有限公司为教育机构拍摄老师授课的短视频信息流素材" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">短视频运营</span>
+            <h3>教育机构信息流素材批量生产</h3>
+            <p>围绕家长真实疑问设计 24 组脚本，测试不同开场结构，帮助客户把有效素材复用率提升到 60% 以上。</p>
+            <div class="case-meta">
+              <span>全国投放 · 2025</span>
+              <button class="like-btn" type="button" data-likes="73" aria-label="点赞该案例"><span aria-hidden="true">♡</span><span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="brand">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="小草传媒有限公司会议室中进行品牌广告创意提案的团队讨论" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">品牌广告片</span>
+            <h3>智能硬件品牌年度形象片</h3>
+            <p>用“让复杂消失”的创意主张串联产品逻辑，通过场景化叙事替代参数罗列，完成品牌印象的重新定义。</p>
+            <div class="case-meta">
+              <span>杭州 · 2025</span>
+              <button class="like-btn" type="button" data-likes="112" aria-label="点赞该案例"><span aria-hidden="true">♡</span><span class="num">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="小草传媒有限公司参与的企业家访谈拍摄，受访人面对镜头交流" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="badge">纪实与访谈</span>
+            <h3>企业创始人系列访谈</h3>
+            <p>一季六集，聚焦决策背后的思考过程，用长期主义叙事塑造企业价值观，成为招商与招聘场景的高频素材。</p>
+            <div class="case-meta">
+              <span>浙江 · 2024</span>
+              <button class="like-btn" type="button" data-likes="88" aria-label="点赞该案例"><span aria-hidden="true">♡</span><span class="num">88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);margin-top:1.2rem">没有匹配到该分类的案例，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="tag">ABOUT</span>
+            <h2 id="aboutTitle">关于小草传媒有限公司</h2>
+          </div>
+          <p style="color:var(--muted)">小草传媒有限公司成立于内容行业快速分化的阶段，团队由广告导演、纪录片摄影师、策略策划与新媒体运营组成。我们相信内容的价值不在于炫技，而在于能否把一个复杂的品牌故事讲得清楚、讲得动人。公司名称里的“小草”提醒我们：真正有生命力的内容，往往扎根在真实的生活土壤里。</p>
+          <ul class="about-list">
+            <li><i class="dot" aria-hidden="true"></i><span><b>懂品牌也懂镜头：</b>策略与制作同处一个团队，避免创意在流转中被稀释。</span></li>
+            <li><i class="dot" aria-hidden="true"></i><span><b>小团队高效率：</b>项目制配置核心成员，减少沟通层级，缩短交付周期。</span></li>
+            <li><i class="dot" aria-hidden="true"></i><span><b>长期陪伴而非一次性：</b>超过七成客户续约合作，内容按季度持续迭代。</span></li>
+            <li><i class="dot" aria-hidden="true"></i><span><b>数据说话：</b>每条内容上线后都会带回复盘结论，指导下一次创作。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="小草传媒有限公司内容团队在办公室讨论品牌短视频脚本与分镜" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PROCESS</span>
+        <h2 id="processTitle">从需求到成片的四步协作流程</h2>
+        <p>小草传媒有限公司用清晰节点管理创意不确定性，让客户在每个阶段都能看到进展与判断依据。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <h3>需求对齐</h3>
+          <p>确认传播目标、受众与内容场景，输出一页式的项目共识文档，明确交付物与节点。</p>
+        </div>
+        <div class="flow-item">
+          <h3>创意提案</h3>
+          <p>提供 2 至 3 个可执行创意方向，含脚本框架、视觉参考与成本预估，供客户决策。</p>
+        </div>
+        <div class="flow-item">
+          <h3>拍摄制作</h3>
+          <p>完成选角、勘景、器材与拍摄排期，现场由导演主导，客户可全程参与监片。</p>
+        </div>
+        <div class="flow-item">
+          <h3>交付复盘</h3>
+          <p>成片交付含多版剪辑与适配尺寸，上线后提供数据复盘与二次传播建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">合作前，你可能想了解的几个问题</h2>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个品牌短视频项目通常需要多久？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>单支品牌短视频从需求对接到成片交付通常为 2 至 3 周，其中创意提案约 5 个工作日，拍摄集中在 1 至 2 天，后期剪辑与调色约 5 至 7 个工作日。如需多地拍摄或大型场景搭建，周期会相应延长，我们会在提案阶段给出明确排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小草传媒有限公司如何保证内容与品牌调性一致？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>项目启动时我们会整理品牌视觉与语言规范，形成一份内容执行手册，包含色调、字体、镜头节奏与禁忌表达。所有脚本与剪辑版本都需经过调性校验，避免风格漂移。合作稳定的客户，这份手册会持续更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持长期内容代运营？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。我们提供按月或按季度的内容代运营服务，包含选题会、脚本库、拍摄日安排与数据复盘。长期合作的优势在于团队对品牌语境的理解会不断累积，内容生产的成本与摩擦都会随之下降。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外地客户如何协作？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小草传媒有限公司以杭州为基地，但项目协作不受地域限制。前期沟通可通过线上会议完成，拍摄阶段团队可前往客户所在地执行，也可协助对接当地场地与器材资源。跨区域项目会提前预留差旅与勘景时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">START A PROJECT</span>
+            <h2 id="contactTitle">和小草传媒有限公司聊聊你的内容计划</h2>
+            <p>无论是一次品牌升级拍摄，还是一条需要持续输出的短视频矩阵，我们都愿意先听清楚你的问题，再给出可执行的建议。</p>
+            <dl>
+              <div><dt>公司名称</dt><dd>小草传媒有限公司</dd></div>
+              <div><dt>办公地址</dt><dd>浙江省杭州市滨江区江南大道内容创意园</dd></div>
+              <div><dt>合作电话</dt><dd>0571-8800-0000</dd></div>
+              <div><dt>商务邮箱</dt><dd>hello@xiaocao-media.cn</dd></div>
+              <div><dt>服务时间</dt><dd>周一至周五 9:30 - 18:30</dd></div>
+            </dl>
+          </div>
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="cname">您的称呼</label>
+              <input id="cname" name="name" type="text" placeholder="例如：王女士" required>
+            </div>
+            <div class="field">
+              <label for="cphone">联系方式</label>
+              <input id="cphone" name="phone" type="tel" placeholder="手机或邮箱" required>
+            </div>
+            <div class="field">
+              <label for="cmsg">项目需求简述</label>
+              <textarea id="cmsg" name="message" rows="4" placeholder="行业、目标、预算区间与期望上线时间" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交合作需求</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>小草传媒有限公司</h3>
+        <p>专注品牌内容营销、短视频制作与影视广告全案的内容型传媒机构，用真实的内容连接品牌与人。</p>
+        <div class="foot-actions">
+          <button class="mini-btn" id="shareBtn" type="button">分享本页</button>
+          <button class="mini-btn" id="copyBtn" type="button">复制链接</button>
+        </div>
+      </div>
+      <div>
+        <h3>业务导航</h3>
+        <ul>
+          <li><a href="#services">品牌内容策略</a></li>
+          <li><a href="#services">短视频与影视广告</a></li>
+          <li><a href="#services">社媒账号运营</a></li>
+          <li><a href="#services">内容投放与复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#cases">精选案例</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小草传媒有限公司 版权所有</span>
+      <span>浙ICP备2026000000号 · 杭州内容创意</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('nav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // case filter
+  var chips=document.querySelectorAll('.chip');
+  var cases=document.querySelectorAll('#caseGrid .case');
+  var noResult=document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.dataset.filter,shown=0;
+      cases.forEach(function(item){
+        var ok=(f==='all'||item.dataset.cat===f);
+        item.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      noResult.style.display=shown?'none':'block';
+    });
+  });
+
+  // likes
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.likes,10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?base+1:base;
+      btn.querySelector('span').textContent=liked?'♥':'♡';
+      showToast(liked?'已点赞这个案例':'已取消点赞');
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // form
+  var form=document.getElementById('contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var phone=document.getElementById('cphone').value.trim();
+    var msg=document.getElementById('cmsg').value.trim();
+    if(!name||!phone||!msg){showToast('请完整填写称呼、联系方式与需求');return;}
+    showToast('已收到您的需求，小草传媒有限公司将尽快联系您');
+    form.reset();
+  });
+
+  // share & copy
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('请复制页面链接分享给你的同事');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var text=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // active nav highlight
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=nav.querySelectorAll('a');
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(l){
+          l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){obs.observe(s);});
+})();
+</script>
+</body>
+</html>
